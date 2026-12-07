@@ -25,7 +25,7 @@
       "https://fastgptplus.com/en/posts/sora-2-api-pricing",
       "https://ai.baidu.com/ai-doc/WENXINWORKSHOP/3m1jdtoz1"
     ],
-    "last_updated": "2026-11-30",
+    "last_updated": "2026-12-07",
     "generator": "scripts/normalize_data.py",
     "stats": {
       "total_models": 99,
@@ -619,14 +619,14 @@
       "context_window": "1M",
       "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
       "notes": "当前主力。阶梯定价：≤200K 输入 $1.25/输出 $10.00；>200K 输入 $2.50/输出 $15.00。输出含 thinking tokens。",
-      "input_price_usd_per_mtok": 1.25,
-      "output_price_usd_per_mtok": 2.5,
-      "price_input": 1.25,
-      "price_output": 2.5,
+      "input_price_usd_per_mtok": 1.0,
+      "output_price_usd_per_mtok": 20.0,
+      "price_input": 1.0,
+      "price_output": 20.0,
       "price_cache_hit": null,
       "price_unit": "$/Mtok",
-      "price_sort_value": 2.5,
-      "price_sort_label": "$2.5/Mtok out"
+      "price_sort_value": 20.0,
+      "price_sort_label": "$20.0/Mtok out"
     },
     {
       "model": "Gemini 2.5 Flash",
@@ -637,14 +637,14 @@
       "context_window": "1M",
       "pricing_url": "https://ai.google.dev/gemini-api/docs/pricing",
       "notes": "文本/图片/视频输入 $0.30，音频输入 $1.00；输出 $2.50。1M 上下文。",
-      "input_price_usd_per_mtok": 0.3,
-      "output_price_usd_per_mtok": 1.0,
-      "price_input": 0.3,
-      "price_output": 1.0,
+      "input_price_usd_per_mtok": 0.1,
+      "output_price_usd_per_mtok": 0.3,
+      "price_input": 0.1,
+      "price_output": 0.3,
       "price_cache_hit": null,
       "price_unit": "$/Mtok",
-      "price_sort_value": 1.0,
-      "price_sort_label": "$1.0/Mtok out"
+      "price_sort_value": 0.3,
+      "price_sort_label": "$0.3/Mtok out"
     },
     {
       "model": "Gemini 2.5 Flash-Lite",
